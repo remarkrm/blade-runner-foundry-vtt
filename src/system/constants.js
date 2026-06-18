@@ -54,6 +54,15 @@ export const NATURES = {
 };
 
 /** @enum {string} */
+export const COVER_STATUSES = {
+  /** @type {'secure'} */ SECURE: 'secure',
+  /** @type {'marked'} */ MARKED: 'marked',
+  /** @type {'flagged'} */ FLAGGED: 'flagged',
+  /** @type {'compromised'} */ COMPROMISED: 'compromised',
+  /** @type {'redacted'} */ REDACTED: 'redacted',
+}
+
+/** @enum {string} */
 export const ARCHETYPES = {
   /** @type {'analyst'} */ ANALYST: 'analyst',
   /** @type {'citySpeaker'} */ CITY_SPEAKER: 'citySpeaker',

@@ -20,9 +20,9 @@
 		</div>
 		<div class="boxed-property">
 			<h3>{{localize "FLBR.HEADER.CoverStatus"}}</h3>
-			<div class="bio-editor">
-				{{{editor system.bio.coverStatus target="system.bio.coverStatus" button=true editable=editable}}}
-			</div>
+			<select name="system.bio.coverStatus">
+				{{selectOptions config.coverStatuses selected=system.bio.coverStatus localize=true}}
+			</select>
 		</div>
 		<div class="boxed-property">
 			<h3>{{localize "FLBR.HEADER.Handler"}}</h3>
